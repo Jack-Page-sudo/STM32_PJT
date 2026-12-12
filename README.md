@@ -89,8 +89,8 @@ Proteus 시뮬레이션 실행 시 bluepill_f103c8 환경에서 생성된 firmwa
 
 ## 8. 시연 동영상
 
-- YouTube URL: 추후 추가
-- 공개 방식: 추후 기재
+- YouTube URL: 사유 확인 후 제공
+- 공개 방식: 사유 확인 후 제공
 
 ## 9. 최종 제출 버전
 
