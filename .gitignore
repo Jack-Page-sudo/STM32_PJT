@@ -39,3 +39,7 @@ __MACOSX/
 *.zip
 *.rar
 *.7z
+
+# Additional Project Files
+/PJT/.mxproject
+/PJT/README.md
