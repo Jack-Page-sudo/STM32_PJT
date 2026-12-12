@@ -43,3 +43,5 @@ __MACOSX/
 # Additional Project Files
 /PJT/.mxproject
 /PJT/README.md
+
+/PJT/ADC_Potentiometer_PWM.ioc
