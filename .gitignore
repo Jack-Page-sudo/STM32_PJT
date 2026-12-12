@@ -1,0 +1,41 @@
+# PlatformIO Build Files
+.pio/
+.vscode/
+*.o
+*.d
+*.a
+*.elf
+*.bin
+*.map
+*.dblite
+/Proteus/bluepill_f103c8/
+
+# Proteus Backup Files
+Project Backups/
+*.pdsprj.*
+*.workspace
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+__MACOSX/
+
+# Temporary Files
+*.tmp
+*.bak
+*.log
+
+# Video Files
+*.mp4
+*.mov
+*.avi
+
+# Final Report
+*.docx
+/STM32_Final_Report.pdf
+
+# Archive Files
+*.zip
+*.rar
+*.7z
