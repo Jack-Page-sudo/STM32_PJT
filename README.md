@@ -89,9 +89,10 @@ Proteus 시뮬레이션 실행 시 bluepill_f103c8 환경에서 생성된 firmwa
 
 ## 8. 시연 동영상
 
-- YouTube URL: 사유 확인 후 제공
-- 공개 방식: 사유 확인 후 제공
+- YouTube URL: https://youtu.be/LFngszb_PL0
+- 공개 방식: 전체 공개
+- 영상 길이: 4분 58초
 
 ## 9. 최종 제출 버전
 
-- Release Tag: v1.0-final (최종 제출 시 생성)
+- Release Tag: v1.0-final
